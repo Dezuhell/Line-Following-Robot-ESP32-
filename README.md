@@ -1,2 +1,2 @@
 # Line-Following-Robot-ESP32-
-I am building a line following using esp32 
+A line-following robot using ESP32, IR sensors, and L298N motor driver.
